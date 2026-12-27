@@ -22,10 +22,10 @@
       "size": 14105678
     },
     "es.elteji.fentfoc": {
-      "versionName": "0.2.8",
-      "versionCode": 12,
-      "apk": "apk/fent-foc-v0.2.8.apk.b64",
-      "sha256": "1a9e86de577f93ce00b1a1b40580dac03eed545179956b82adcd84ba3067b6b2",
+      "versionName": "0.2.9",
+      "versionCode": 13,
+      "apk": "apk/fent-foc-v0.2.9.apk.b64",
+      "sha256": "4dfe8848612dc7aa72eb3275668c6b396ea7e008091f1f2e9ca410c36bf75d5f",
       "size": 507520
     }
   }
