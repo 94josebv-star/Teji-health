@@ -20,12 +20,13 @@
       "apk": "apk/dieta-y-compra-v0.1.7.apk.b64",
       "sha256": "60afd0407b0180003fa383aaad8b993786e1bbd361aa8f866fdec55ff0716524",
       "size": 14105678
-    }
-  },
-  "pending": {
+    },
     "es.elteji.fentfoc": {
-      "name": "fent foc",
-      "status": "v0.1 en construcción; entrará al publicarse"
+      "versionName": "0.1.2",
+      "versionCode": 3,
+      "apk": "apk/fent-foc-v0.1.2.apk.b64",
+      "sha256": "5ea2c04e379333ff925328f88d1d2ece10206550c473b4d59f40dd8a1921f6ff",
+      "size": 329860
     }
   }
 }
