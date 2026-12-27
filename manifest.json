@@ -1,0 +1,31 @@
+{
+  "tejihealth": {
+    "versionName": "0.1.0",
+    "versionCode": 1,
+    "apk": "apk/teji-health-v0.1.0.apk.b64",
+    "sha256": "903d8feabd7765ade822475e196942e6d7fd5a49dc351a591d7c0f2e12b208c0",
+    "size": 28359353
+  },
+  "apps": {
+    "com.teji.entrenamiento": {
+      "versionName": "0.2.2",
+      "versionCode": 8,
+      "apk": "apk/forja-v0.2.2.apk.b64",
+      "sha256": "36fa3cc33a4f7ca11e2592a7283f5b8681d08105cd218ced85aeafc4e5d7f108",
+      "size": 14138478
+    },
+    "es.elteji.dietaycompra": {
+      "versionName": "0.1.7",
+      "versionCode": 8,
+      "apk": "apk/dieta-y-compra-v0.1.7.apk.b64",
+      "sha256": "60afd0407b0180003fa383aaad8b993786e1bbd361aa8f866fdec55ff0716524",
+      "size": 14105678
+    }
+  },
+  "pending": {
+    "es.elteji.fentfoc": {
+      "name": "fent foc",
+      "status": "v0.1 en construcción; entrará al publicarse"
+    }
+  }
+}
